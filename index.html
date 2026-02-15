@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>School Announcement</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg custom-navbar">
+    <div class="container nav-inner">
+        <a class="navbar-brand fw-bold" href="#">Next Announcement</a>
+        <div class="ms-auto d-flex gap-4">
+            <a href="#" class="nav-link">Newest</a>
+            <a href="#" class="nav-link">Timeline</a>
+            <a href="#" class="nav-link">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container-fluid main-wrapper">
+
+<!-- ================= CURRENT EVENT ================= -->
+
+<div class="section-title">
+    <h2>Current Event</h2>
+    <div class="section-divider"></div>
+</div>
+
+<div class="tabs d-flex">
+    <div class="tab active" data-date="1">12 Feb</div>
+    <div class="tab" data-date="2">13 Feb</div>
+    <div class="tab" data-date="3">14 Feb</div>
+    <div class="tab" data-date="4">15 Feb</div>
+    <div class="tab" data-date="5">16 Feb</div>
+</div>
+
+<div class="cards">
+    <div class="card active" id="card-1">
+        <div class="overlay-content">
+            <h1>School Hackathon</h1>
+            <p>An intensive event where students work in teams to create digital solutions (websites/applications) within 3 days.</p>
+            <ul>
+                <li>Time: 08:00 - 15:00 WIB</li>
+                <li>Location: School Hall</li>
+            </ul>
+            <button>More Information</button>
+        </div>
+    </div>
+
+    <div class="card" id="card-2">
+        <div class="overlay-content">
+            <h1>Game Development Day</h1>
+            <p>A game creation event using tools such as Scratch, Construct, Unity, or Python Arcade in a mini hackathon format.</p>
+            <ul>
+                <li>Time: 13:00 - 15:00 WIB</li>
+                <li>Location: Computer Lab</li>
+            </ul>
+            <button>More Information</button>
+        </div>
+    </div>
+
+    <div class="card" id="card-3">
+        <div class="overlay-content">
+            <h1>School Esports Tournament</h1>
+            <p>A virtual sports game tournament such as FIFA or NBA2K for students who enjoy combining sports and gaming.</p>
+            <ul>
+                <li>Time: 07:00 - 15:00 WIB</li>
+                <li>Location: Auditorium</li>
+            </ul>
+            <button>More Information</button>
+        </div>
+    </div>
+
+    <div class="card" id="card-4">
+        <div class="overlay-content">
+            <h1>UI/UX Workshop</h1>
+            <p>An introductory workshop on user interface and user experience design using Figma or other design tools.</p>
+            <ul>
+                <li>Time: 13:00 - 15:00 WIB</li>
+                <li>Location: Auditorium</li>
+            </ul>
+            <button>More Information</button>
+        </div>
+    </div>
+
+    <div class="card" id="card-5">
+        <div class="overlay-content">
+            <h1>RPL Coding Competition</h1>
+            <p>An internal school programming competition to test students' logic, algorithms, and problem-solving skills using languages such as Python, Java, or JavaScript.</p>
+            <ul>
+                <li>Time: 08:00 - 15:00 WIB</li>
+                <li>Location: Universitas Indonesia</li>
+            </ul>
+            <button>More Information</button>
+        </div>
+    </div>
+</div>
+
+<!-- ================= PREVIOUS EVENT ================= -->
+
+<div class="previous-section">
+
+    <div class="section-title mt-5">
+        <h2>Timeline</h2>
+        <div class="section-divider"></div>
+    </div>
+
+    <!-- ROW 1 -->
+    <div class="timeline-wrapper">
+        <div class="timeline-dates">
+            <div class="date-item">10 Feb</div>
+            <div class="date-item">8 Feb</div>
+            <div class="date-item">2 Feb</div>
+            <div class="date-item">1 Feb</div>
+            <div class="date-item">29 Jan</div>
+        </div>
+
+        <div class="timeline-line-wrapper">
+            <svg class="timeline-svg" viewBox="0 0 100 20" preserveAspectRatio="none">
+                <line x1="0" y1="10" x2="100" y2="10" stroke="#ff9ecb" stroke-width="3"/>
+            </svg>
+            <div class="timeline-dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div>
+
+        <div class="timeline-row">
+            <div class="previous-card">
+                <img src="images/event1.jpeg">
+                <h5>Fun Run</h5>
+                <p>A short-distance running event in the school yard to promote a healthy and active lifestyle among students.</p>
+                <br>
+                <button>More</button>
+            </div>
+            <div class="previous-card">
+                <img src="images/event2.jpg">
+                <h5>Drama Theater Performance</h5>
+                <p>A theater performance by students featuring modern or traditional stories to enhance artistic and public speaking skills.</p>
+                <button>More</button>
+            </div>
+            <div class="previous-card">
+                <img src="images/event3.jpg">
+                <h5>School Band and Music Festival</h5>
+                <p>A school music festival showcasing student bands, choirs, or traditional musical instrument performances.</p>
+                <button>More</button>
+            </div>
+            <div class="previous-card">
+                <img src="images/event4.jpg">
+                <h5>Cyber Security Workshop</h5>
+                <p>An educational seminar about data security, digital ethics, and how to protect systems from cyber attacks.</p>
+                <button>More</button>
+            </div>
+            <div class="previous-card">
+                <img src="images/event5.jpg">
+                <h5>RPL Mini Exhibition</h5>
+                <p>A small exhibition in classrooms or the school hall showcasing semester projects such as CRUD systems, games, or simple IoT applications.</p>
+                <button>More</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="timeline-wrapper">
+        <div class="timeline-dates">
+            <div class="date-item">25 Jan</div>
+            <div class="date-item">21 Jan</div>
+            <div class="date-item">16 Jan</div>
+            <div class="date-item">11 Jan</div>
+            <div class="date-item">3 Jan</div>
+        </div>
+
+        <div class="timeline-line-wrapper">
+            <svg class="timeline-svg" viewBox="0 0 100 20" preserveAspectRatio="none">
+                <line x1="0" y1="10" x2="100" y2="10" stroke="#ff9ecb" stroke-width="3"/>
+            </svg>
+            <div class="timeline-dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div>
+
+        <div class="timeline-row">
+            <div class="previous-card">
+                <img src="images/event6.jpeg">
+                <h5>Mobile App Development Workshop</h5>
+                <p>A workshop on building simple Android applications using tools such as Flutter or MIT App Inventor.</p>
+                <button>More</button>
+            </div>
+            <div class="previous-card">
+                <img src="images/event7.jpg">
+                <h5>Tech Talk with Alumni</h5>
+                <p>A sharing session with RPL alumni who are already working or studying in the IT field to provide motivation and industry insights.</p>
+                <button>More</button>
+            </div>
+            <div class="previous-card">
+                <img src="images/event8.jpg">
+                <h5>Futsal Tournament</h5>
+                <p>A mini futsal league between classes or departments using a round-robin system, focusing on teamwork and sportsmanship.</p>
+                <br>
+                <button>More</button>
+            </div>
+            <div class="previous-card">
+                <img src="images/event9.jpg">
+                <h5>Culture Day</h5>
+                <p>A cultural exhibition featuring local and international traditions, including dances, music, costumes, and traditional foods.</p>
+                <button>More</button>
+            </div>
+            <div class="previous-card">
+                <img src="images/event10.jpg">
+                <h5>New Academic Year Celebration</h5>
+                <p>A celebration of the new academic year with various events and educational activities for all grade levels.</p>
+                <button>More</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
